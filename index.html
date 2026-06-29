@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task Manager | Day 11</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <h1>
+
+            <i class="fa-solid fa-list-check"></i>
+
+            Task Manager
+
+        </h1>
+
+        <p>
+
+            Organize your daily tasks efficiently.
+
+        </p>
+
+    </header>
+
+    <!-- ================= ADD TASK ================= -->
+
+    <section class="task-form">
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter your task...">
+
+        <button id="addTaskBtn">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Add Task
+
+        </button>
+
+    </section>
+
+    <!-- ================= SEARCH & FILTER ================= -->
+
+    <section class="controls">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search tasks...">
+
+        <select id="filterSelect">
+
+            <option value="all">All Tasks</option>
+
+            <option value="completed">Completed</option>
+
+            <option value="pending">Pending</option>
+
+        </select>
+
+    </section>
+
+    <!-- ================= STATISTICS ================= -->
+
+    <section class="statistics">
+
+        <div class="stat-card">
+
+            <h3>Total</h3>
+
+            <h2 id="totalTasks">0</h2>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h3>Completed</h3>
+
+            <h2 id="completedTasks">0</h2>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h3>Pending</h3>
+
+            <h2 id="pendingTasks">0</h2>
+
+        </div>
+
+    </section>
+
+    <!-- ================= TASK LIST ================= -->
+
+    <section class="task-section">
+
+        <h2>
+
+            My Tasks
+
+        </h2>
+
+        <div id="taskList">
+
+            <!-- Tasks will appear here -->
+
+        </div>
+
+    </section>
+
+    <!-- ================= EMPTY STATE ================= -->
+
+    <section id="emptyState" class="empty-state">
+
+        <i class="fa-solid fa-clipboard-list"></i>
+
+        <h3>No Tasks Found</h3>
+
+        <p>
+
+            Add your first task to start managing your work.
+
+        </p>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+
+            Day 11 Project | Ahmed Umer Roshaan
+
+        </p>
+
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
